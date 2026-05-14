@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Envie seus arquivos</title>
+
+  <link rel="stylesheet" href="stylles.css">
+
+</head>
+
+<body>
+
+  <div class="navbar">
+
+    <div class="logo">
+      UNIÃO
+    </div>
+
+    <div class="menu">
+      <a href="#">Sair</a>
+    </div>
+
+  </div>
+
+  <div class="container">
+
+    <div class="card">
+
+      <h2>Envio de Arquivos</h2>
+
+      <label>Tipo de Arquivo</label>
+
+      <select id="tipo">
+
+        <option value="">
+          Selecione
+        </option>
+
+        <option value="Contracheques">
+          Contracheques
+        </option>
+
+        <option value="Vendas">
+          Vendas
+        </option>
+
+        <option value="Ocupação X Retorno de Viagem">
+          Ocupação X Retorno de Viagem
+        </option>
+
+      </select>
+
+      <!-- CONTEÚDO DINÂMICO -->
+      <div id="conteudo-dinamico"></div>
+
+    </div>
+
+  </div>
+
+  <script src="logic.js"></script>
+
+</body>
+
+</html>

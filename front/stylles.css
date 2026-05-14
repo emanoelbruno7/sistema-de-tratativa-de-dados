@@ -1,0 +1,127 @@
+:root {
+  --bg: #1f2a5a;
+  --card: #2b3675;
+  --input: #1c2552;
+  --text: #ffffff;
+  --text-soft: #bfc4e0;
+  --border: rgba(255,255,255,0.08);
+  --accent: #4c6fff;
+}
+#destinos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+.hidden {
+  display: none;
+}
+.destino-item {
+  background: var(--input);
+  border: 1px solid var(--border);
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--text-soft);
+  transition: 0.2s;
+}
+
+.destino-item:hover {
+  background: #36459a;
+}
+
+.destino-item input {
+  margin-right: 6px;
+}
+/* Reset básico */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #18214a;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.menu a {
+  color: var(--text-soft);
+  margin-left: 20px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+/* CENTRALIZAÇÃO */
+.container {
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+}
+
+/* CARD */
+.card {
+  width: 420px;
+  background: var(--card);
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+/* TÍTULO */
+.card h2 {
+  margin-bottom: 20px;
+}
+
+/* INPUTS */
+.card label {
+  font-size: 13px;
+  color: var(--text-soft);
+  margin-top: 10px;
+  display: block;
+}
+
+.card input,
+.card select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--input);
+  color: white;
+  outline: none;
+}
+
+/* BOTÕES */
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #3a458f;
+  color: white;
+}
+
+button.primary {
+  background: var(--accent);
+}
